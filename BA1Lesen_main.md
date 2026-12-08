@@ -45,11 +45,11 @@ Iris Murdoch, *Die Souveränität des Guten*, übers. v. Eva-Maria Düringer, Fr
 | 26.10.2026 | Gottfried Gabriel, „Zur Interpretation philosophischer und literarischer Texte“ |  |
 | 02.11.2026 | Iris Murdoch: Leben und Werk; erste Lektüre |  |
 | 09.11.2026 | Lektüre und Gliederung  | Abgabe Gliederung: 20.11. |
-| 16.11.2026 | Lektüre und Lesetechniken: Distant, Deep und Close Reading |  |
+| 16.11.2026 | Lektüre und Lesetechniken |  |
 | 23.11.2026 | Führung durch die Fachbibliothek |  |
-| 30.11.2026 | Lektüre und Lesetechniken / Forschungsliteratur | Abgabe Leseübung 11.12.2026  |
+| 30.11.2026 | Lektüre und Lesetechniken / Forschungsliteratur |   |
 | 07.12.2026 | keine Sitzung: Literaturrecherche | Abgabe Literaturliste 11.12.2026  |
-| 14.12.2026 | Besprechung / Argumentationsrekonstruktion | |
+| 14.12.2026 | Besprechung der Recherche; Close Reading | Abgabe Leseübung 08.01.2027 |
 | 11.01.2027 | Lektüre / Argumentationsrekonstruktion | |
 | 18.01.2027 | Forschung: Wie schreibt man einen Essay? Textgrundlage: Annett Welsch: Der Essay als Denkbewegung, in: Dialektik, Zeitschrift für Kulturphilosophie, 2/2003;  Aufgabenstellung Essay & Argumentationsrekonstruktion  |Abgabe Essay **oder** Rekonstruktion 30.01.2027|
 | 25.01.2027 | Keine Sitzung: Schreibzeit | |
