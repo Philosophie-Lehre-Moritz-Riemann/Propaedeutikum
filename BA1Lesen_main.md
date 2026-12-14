@@ -163,6 +163,21 @@ Findet Fehler in den folgenden Angaben:
 
 >Moralphilosophie ist die Untersuchung der wichtigsten aller menschlichen Aktivitäten; und meines Erachtens muss man zwei Grundansprüche an sie stellen. Die Untersucheung sollte realistisch sein. Im Gegensatz zu den Naturen anderer, hypothetischer geistiger Wesen hat die menschliche Natur bestimmte feststellbare Eigenschaften und diese sollten in jeder Diskussion über Moral angemessen berücksichtigt werden. Zweitens, da ein ethisches System gar nicht umhinkann, ein Ideal zu empfehlen, sollte sie ein würdiges Ideal empfehlen. Ethik sollte keine Analyse von gewöhnlichem, mittelmäßigem Verhalten sein, sndern eine Hypothes über gutes Verhalten und darüber, was man einüben kann. "Wie können wir uns besser machen?" ist eine Frage, derer Moralphilosoph:innen sich annehmen sollten. Und wenn meine Vermutung stimmt, so wird die Antwort zumindest teilweise in erklärenden und überzeugenden Metaphern bestehen. (Die Souveränität des Guten, S. 93-94)
 
+**Close Reading im Anschluss an Spivak: Mögliche Schritte**
+
+(Rekonstruktion aus Spivaks dekonstruktiver Lektürepraxis, kein von ihr selbst formuliertes Schema)
+
+1. Intime Erstlektüre: Den Text in seiner eigenen Logik lesen, mit „kritischer Intimität“ statt kritischer Distanz. *Was will der Text leisten? Welches Problem stellt er sich, und mit welchen Mitteln löst er es?*
+2. Argumentation und tragende Begriffe rekonstruieren: Begriffe, Unterscheidungen und Voraussetzungen herausarbeiten, die das Argument stützen. *Was muss gelten, damit die Argumentation funktioniert?*
+3. Auf Sprache und Rhetorik achten: Metaphern, Beispiele, Übersetzungsprobleme und Bedeutungsverschiebungen untersuchen, möglichst am Originalwortlaut. *Wo tut die Rhetorik etwas anderes, als die Logik behauptet?*
+4. Die Ränder lesen: Fußnoten, Einschübe, beiläufige Beispiele und abgebrochene Gedanken prüfen. *Was wird als nebensächlich behandelt, aber vom Argument gebraucht?*
+5. Verwerfung (foreclosure) aufspüren: Nach der Figur oder Perspektive fragen, die ausgeschlossen werden muss, damit das universale Subjekt des Textes auftreten kann. *Wer kann hier nicht sprechen, urteilen oder Adressat sein? Wessen Arbeit oder Wissen wird vorausgesetzt?*
+6. Den Text geopolitisch und historisch situieren: Koloniale, ökonomische und geschlechtliche Ordnungen ausgehend von den Textstellen einbeziehen, statt sie von außen überzustülpen. *Von wo aus wird gesprochen? Welche Weltordnung trägt die Begriffe?*
+7. Die eigene Leseposition reflektieren: Die Bedingungen der eigenen Lektüre mitlesen. *Welche Interessen, Privilegien und disziplinären Gewohnheiten lenken mich?*
+8. Affirmative Sabotage (ab-use): Den Text nicht verwerfen, sondern seine Mittel so wenden, dass sie etwas leisten, was er nicht vorgesehen hat. *Was lässt sich mit diesem Text gegen seine eigenen Begrenzungen denken?*
+
+
+
 ### Aufgabe zur nächsten Sitzung am 11.01.2027
 
 1. Lest "Die Souveränität des Guten" (S. 93-120).
