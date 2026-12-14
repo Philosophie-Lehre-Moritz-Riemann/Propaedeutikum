@@ -50,7 +50,7 @@ Iris Murdoch, *Die Souveränität des Guten*, übers. v. Eva-Maria Düringer, Fr
 | 30.11.2026 | Lektüre und Lesetechniken / Forschungsliteratur |   |
 | 07.12.2026 | keine Sitzung: Literaturrecherche | Abgabe Literaturliste 11.12.2026  |
 | 14.12.2026 | Besprechung der Recherche; Close Reading | Abgabe Leseübung 08.01.2027 |
-| 11.01.2027 | Lektüre / Argumentationsrekonstruktion | |
+| 11.01.2027 | BEsprechung Close Reading; Einführung Argumentationsrekonstruktion | im OLAT: Hübl |
 | 18.01.2027 | Forschung: Wie schreibt man einen Essay? Textgrundlage: Annett Welsch: Der Essay als Denkbewegung, in: Dialektik, Zeitschrift für Kulturphilosophie, 2/2003;  Aufgabenstellung Essay & Argumentationsrekonstruktion  |Abgabe Essay **oder** Rekonstruktion 30.01.2027|
 | 25.01.2027 | Keine Sitzung: Schreibzeit | |
 | 01.02.2027 | Abschlussdiskussion |  |
@@ -139,4 +139,33 @@ G. Gabriel: „Zur Interpretation philosophischer und literarischer Texte“ (im
 3. Lest Jonas Pfister: Werkzeuge des Philosophierens, Kapitel 7 (im OLAT)
 4. Recherchiert dazu die Begriffe Distant Reading, Close Reading und Deep Reading
 
+## Sitzung am 14.12.
+
+### Besprechung der Recherche
+
+Findet Fehler in den folgenden Angaben:
+
+1. Munz, P.: Iris Murdoch: Lob der Kontingenz in: Munz, R. (Hgg): Philosophinnen des 20. Jahrhunderts, Darmstadt 2004, 138-158
+2. Murdoch, Iris: Die Souveränität des Guten. Aus dem Englischen und mit einem Nachwort von Eva-Maria Düringer, Suhrkamp Verlag, Berlin 2023
+3. Kranz, Margarita (2007): Band 13: Register. In Ritter, Joachim ; Gründer, Karlfried ; Gabel, Gottfried (1971): Historisches Wörterbuch der Philosophie. Schwabe AG. Basel
+4. Titel: Chance and the modern British novel: from Henry Green to Iris Murdoch.
+   - Autor. Joradan, Julia *1978*
+   - Sprache: English
+   - Veröffentlichung: London: Continuum c2010
+   - Schlagwort: Chance Literature; Englisch fiction - 20th century – History and critism.
+5. Kuhn, H., & Nusser, K.-H. (2017). Liebe. In J. Ritter, K. Gründer, & G. Gabriel (Hrsg.), Historisches Wörterbuch der Philosophie online (Bd. 5). Schwabe Verlag.
+6. Moran, Richard, 2012, “Iris Murdoch and Existentialism”, in Broackes 2012b: 181–196.
+7. Neumann, O. : Aufmerksamkeit. In: Ritter, Joachim (Hrsg.): Historisches Wörterbuch der Philosophie. Bd. 1: A-C. Darmstadt: Wissenschaftliche Buchgesellschaft, 1971, Sp. 635-645.
+8. Bien, G./ Frese, J./ Goerdt, W. u.a.: Artikel: Aufmerksamkeit, in: Historisches Wörterbuch der Philosophie, hrsg. v. Ritter, J., Darmstadt 1971, Bd. 1, S. 635-645
+
+
+### Close Reading
+
+>Moralphilosophie ist die Untersuchung der wichtigsten aller menschlichen Aktivitäten; und meines Erachtens muss man zwei Grundansprüche an sie stellen. Die Untersucheung sollte realistisch sein. Im Gegensatz zu den Naturen anderer, hypothetischer geistiger Wesen hat die menschliche Natur bestimmte feststellbare Eigenschaften und diese sollten in jeder Diskussion über Moral angemessen berücksichtigt werden. Zweitens, da ein ethisches System gar nicht umhinkann, ein Ideal zu empfehlen, sollte sie ein würdiges Ideal empfehlen. Ethik sollte keine Analyse von gewöhnlichem, mittelmäßigem Verhalten sein, sndern eine Hypothes über gutes Verhalten und darüber, was man einüben kann. "Wie können wir uns besser machen?" ist eine Frage, derer Moralphilosoph:innen sich annehmen sollten. Und wenn meine Vermutung stimmt, so wird die Antwort zumindest teilweise in erklärenden und überzeugenden Metaphern bestehen. (Die Souveränität des Guten, S. 93-94)
+
+### Aufgabe zur nächsten Sitzung am 11.01.2027
+
+1. Lest "Die Souveränität des Guten" (S. 93-120).
+2. Interpretiert die Seiten 94-96 im Modus des "Close Reading" und dokumentiert eure Lektüre auf 2 Seiten. Abgabe: 8.1.2027.
+3. Lest das Handout "Grundwissen Argumentationstheorie" von Philipp Hübl (im OLAT).
 
