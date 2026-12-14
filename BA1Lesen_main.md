@@ -50,7 +50,7 @@ Iris Murdoch, *Die Souveränität des Guten*, übers. v. Eva-Maria Düringer, Fr
 | 30.11.2026 | Lektüre und Lesetechniken / Forschungsliteratur |   |
 | 07.12.2026 | keine Sitzung: Literaturrecherche | Abgabe Literaturliste 11.12.2026  |
 | 14.12.2026 | Besprechung der Recherche; Close Reading | Abgabe Leseübung 08.01.2027 |
-| 11.01.2027 | BEsprechung Close Reading; Einführung Argumentationsrekonstruktion | im OLAT: Hübl |
+| 11.01.2027 | Besprechung Close Reading; Einführung Argumentationsrekonstruktion | im OLAT: Hübl |
 | 18.01.2027 | Forschung: Wie schreibt man einen Essay? Textgrundlage: Annett Welsch: Der Essay als Denkbewegung, in: Dialektik, Zeitschrift für Kulturphilosophie, 2/2003;  Aufgabenstellung Essay & Argumentationsrekonstruktion  |Abgabe Essay **oder** Rekonstruktion 30.01.2027|
 | 25.01.2027 | Keine Sitzung: Schreibzeit | |
 | 01.02.2027 | Abschlussdiskussion |  |
